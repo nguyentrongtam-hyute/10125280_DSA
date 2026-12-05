@@ -44,9 +44,6 @@ Chương trình hiện menu, nhập số thứ tự (`1`–`4`) để chạy, `0
 |  4   | `TH6C8.cs` | Tự thực hành 6 | Quản lý sinh viên: in danh sách có ĐiểmTB > 7, xây BST theo MaSV, tìm kiếm nhanh theo MaSV trong cây                                                    |
 
 ## Kết quả chạy
-
-> Kết quả dưới đây là **kết quả mẫu** tính theo logic của chương trình với dữ liệu mẫu ghi ở từng bài (chưa chạy thật trên .NET). Thứ tự theo tên dùng `CompareTo` nên phụ thuộc culture của máy.
-
 ### Menu 1 – Áp dụng 1 – Quản lý danh bạ
 
 Chọn `2` (nạp danh sách mẫu), rồi `3` (hiển thị):
